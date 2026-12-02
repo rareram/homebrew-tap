@@ -1,11 +1,11 @@
 cask "nudgeline" do
-  version "0.4.452"
-  sha256 "4a0c6070c8a9154428b0ccc4efac8ca1effbc74e7f14444a342468716641808a"
+  version "0.5.456"
+  sha256 "47f8cee0912c9218e993db76da5c0a441f42b8390bee0012fe1089444a91af37"
 
   url "https://github.com/rareram/NudgeLine/releases/download/v#{version}/NudgeLine.zip"
   name "NudgeLine"
   desc "Subtle macOS screen-edge timeline bar for today's calendar events"
-  homepage "https://github.com/rareram/NudgeLine"
+  homepage "https://nudgeline.web.app/"
 
   depends_on macos: :sequoia
 

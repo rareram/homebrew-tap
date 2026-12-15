@@ -1,6 +1,6 @@
 cask "nudgeline" do
-  version "0.6.496"
-  sha256 "dd9ee92c7b376ee9bd8f3f09eec44a14b7cc813e0bd667ccfe142084a3968542"
+  version "1.0.514"
+  sha256 "cf03049b01ae5d60cd376fb79ef8b198e12ba70ca28dd715135b2080eaf91861"
 
   url "https://github.com/rareram/NudgeLine/releases/download/v#{version}/NudgeLine.zip"
   name "NudgeLine"

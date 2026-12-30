@@ -1,6 +1,6 @@
 cask "nudgeline" do
-  version "1.0.514"
-  sha256 "cf03049b01ae5d60cd376fb79ef8b198e12ba70ca28dd715135b2080eaf91861"
+  version "1.1.531"
+  sha256 "fe8fc14cfefaca5d9cfebe30ad31a0bf6a026dc3cec67c56d46e250d0cbcccff"
 
   url "https://github.com/rareram/NudgeLine/releases/download/v#{version}/NudgeLine.zip"
   name "NudgeLine"
@@ -20,9 +20,10 @@ cask "nudgeline" do
   app "NudgeLine.app"
 
   postflight do
-    # Gatekeeper 격리 플래그 해제 (휴지통으로 이동 경고 원천 차단)
+    # 비공증 폴백 빌드 대응: 격리 플래그가 남아 있으면 조용히 해제
     system_command "/usr/bin/xattr",
                    args: ["-d", "com.apple.quarantine", "#{appdir}/NudgeLine.app"],
+                   must_succeed: false,
                    sudo: false
 
     # 2. 업그레이드/설치 완료 즉시 신버전 NudgeLine 자동 실행
